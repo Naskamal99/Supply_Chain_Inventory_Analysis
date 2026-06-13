@@ -20,3 +20,6 @@ The production-ready scripts created for this analysis include:
 ## Key Insights & Business Recommendations
 * **Delivery Bottleneck Identified:** Operational analysis highlights **WarePlus (Canada)** as the highest bottleneck risk. They hold the highest total number of urgent "Needs Reorder" items, yet they maintain the slowest average shipping turnaround time (over 13 days). *Action Plan: Renegotiate shipping SLAs or shift high-velocity items to local lines.*
 * **Capital Concentration Exposure:** Financial profiling shows that the vast majority of warehouse capital investment is concentrated within just two vendors: **SupplyCo** and **DirectGoods**. *Action Plan: Establish secondary backup supplier channels to protect business continuity against unexpected vendor operational shutdowns.*
+## Live Interactive Dashboard
+View and interact with the full dashboard online here:  
+https://public.tableau.com/views/EnterpriseInventoryOverview/InventorySupplierperformanceDashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link 
